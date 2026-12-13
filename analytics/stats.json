@@ -1,5 +1,5 @@
 {
-  "dernièreMiseAJour": "2026-12-13T07:01:28.310Z",
+  "dernièreMiseAJour": "2026-12-13T23:19:37.598Z",
   "methode": 2,
   "total": 64,
   "dont_salon": 12,
@@ -556,7 +556,7 @@
     }
   },
   "page_salon": {
-    "visites": 35,
+    "visites": 37,
     "jours": [
       {
         "date": "2026-10-01",
@@ -626,6 +626,11 @@
       {
         "date": "2026-12-03",
         "visites": 1,
+        "telechargements": 0
+      },
+      {
+        "date": "2026-12-13",
+        "visites": 2,
         "telechargements": 0
       }
     ]
